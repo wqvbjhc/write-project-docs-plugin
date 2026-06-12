@@ -113,8 +113,12 @@ CUDA_VISIBLE_DEVICES="0" python train.py \
 | **Frontend App** | Components, state management, routing, build & deploy |
 | **SDK / Library** | API reference, migration guide, contributing guide |
 | **CLI Tool** | Command reference, config, plugin development |
-| **Go / Rust / C/C++** | Public API, build system, architecture, platform porting |
+| **Go** | Public API, build system, architecture, platform porting |
+| **Rust** | Public API, build system, architecture, platform porting |
+| **C/C++** | Public API, build system, architecture, platform porting |
 | **DevOps / Infra** | Topology, runbooks, alerting, incident response |
+| **Mobile** | Platform-specific APIs, build configs, release workflow |
+| **Fullstack** | End-to-end architecture, API + UI integration, deployment |
 | **Monorepo** | Package index, dependency graph, shared tooling |
 | **Data Engineering** | Pipeline catalog, data lineage, schema reference |
 
@@ -180,6 +184,10 @@ Discovery → Structure → Generation → Validation → Polish
 | Project awareness | One-size-fits-all | 13 type-specific templates and validation rules |
 | Existing docs | Ignores them | Detects, audits, decides update vs rewrite |
 | Doc frameworks | Markdown only | Adapts to MkDocs, Docusaurus, Sphinx, mdBook |
+
+## 更新记录
+
+- 2026-06-11 AI 自动扫描更新：项目类型表从 9 种扩展为 13 种，拆分 Go/Rust/C/C++ 为独立条目，补充 Mobile 和 Fullstack 类型
 
 ## License
 
